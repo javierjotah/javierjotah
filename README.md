@@ -18,4 +18,4 @@ I design the model and write the specification before any code exists, then buil
 
 ### Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/javierjotah) · javierjhg2000@gmail.com
+[LinkedIn](https://www.linkedin.com/in/javierjotah) · [Portfolio](https://javierjotah.github.io)
